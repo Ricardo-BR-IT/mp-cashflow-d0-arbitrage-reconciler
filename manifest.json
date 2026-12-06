@@ -1,0 +1,28 @@
+{
+  "slug": "mp-cashflow-d0-arbitrage-reconciler",
+  "name": "MP-CashFlow-D0-Arbitrage-Reconciler",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Operations & Treasury Automation",
+  "pitch_summary": "Automates the reconciliation of net settlement variances by calculating the exact cost-of-capital impact between D+0 and D+30 liberation tiers, flagging discrepancies between MP API reported fees and bank statement deposits.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_liquidity_cost_variance",
+    "reconcile_net_settlement_payouts",
+    "audit_fee_structure_compliance"
+  ],
+  "sample_payload": {
+    "transaction_id": "1234567890",
+    "liberation_date_target": "2023-12-01",
+    "fee_tier_applied": "D+30",
+    "expected_net_amount": 1500.5,
+    "actual_payout_amount": 1485.2,
+    "is_split_payment": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "read",
+    "offline_access",
+    "payments.read"
+  ],
+  "payment_url": "https://buy.stripe.com/fZu5kFgMFe0y5C4cEr9N02a"
+}
